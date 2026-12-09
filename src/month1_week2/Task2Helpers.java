@@ -6,7 +6,7 @@ public class Task2Helpers {
         System.out.println(maxOfThree(3, 9, 5));
         System.out.println(maxOfThree(3, 5, 9));
         System.out.println(maxOfThree(7, 7, 7));
-        printLine(8);
+        printLine(8, '-');
     }
 
     private static boolean isEven(int n) {
@@ -20,9 +20,9 @@ public class Task2Helpers {
         return max;
     }
 
-    private static void printLine(int length) {
+    static void printLine(int length, char symbol) {
         for (int i = 0; i < length; i++) {
-            System.out.print("-");
+            System.out.print(symbol);
         }
         System.out.println();
     }
