@@ -2,7 +2,8 @@ package month1_week2;
 
 public class WordsCounter {
     public static void main(String[] args) {
-
+        System.out.println(countWords("Hello Java!"));
+        System.out.println(countWords("Hello - Java!"));
     }
 
     private static int countWords(String text) {
@@ -10,8 +11,10 @@ public class WordsCounter {
         text = text.trim();
 
         for (int i = 0; i < text.length(); i++) {
-            if (i == 0) {
-
+            if (Character.isLetter(text.charAt(i))) {
+                if (i == 0 || text.charAt(i - 1) == ' ') {
+                    words++;
+                }
             }
         }
 
