@@ -16,7 +16,7 @@ public class Task3MinAndMax {
         System.out.println(Arrays.toString(arr) + " -> max: " + max(arr) + ", min: " + min(arr));
     }
 
-    private static int max(int[] numbers) {
+    static int max(int[] numbers) {
         int max = numbers[0];
         for (int i = 1; i < numbers.length; i++) {
             if (numbers[i] > max) {
